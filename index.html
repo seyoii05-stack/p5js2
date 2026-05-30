@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>이세영의 Creative Coding Gallery</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+    color:white;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#cbd5e1;
+    font-size:1.1rem;
+}
+
+.gallery{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+
+    padding-bottom:50px;
+}
+
+.card{
+    position:relative;
+    overflow:hidden;
+
+    border-radius:25px;
+
+    text-decoration:none;
+    color:white;
+
+    box-shadow:0 12px 35px rgba(0,0,0,0.35);
+
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.03);
+}
+
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    display:block;
+}
+
+.info{
+    position:absolute;
+    bottom:0;
+    width:100%;
+
+    padding:20px;
+
+    background:rgba(0,0,0,0.75);
+    backdrop-filter:blur(4px);
+}
+
+.info h2{
+    margin-bottom:8px;
+    font-size:1.4rem;
+}
+
+.info p{
+    color:#dbeafe;
+    font-size:0.95rem;
+}
+
+.tag{
+    position:absolute;
+    top:15px;
+    right:15px;
+
+    padding:7px 14px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+    font-size:0.9rem;
+}
+
+.static{
+    background:#2563eb;
+}
+
+.dynamic{
+    background:#ec4899;
+}
+
+footer{
+    text-align:center;
+    color:white;
+    padding:30px;
+    opacity:0.8;
+}
+
+@media(max-width:800px){
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎨 Creative Coding Gallery</h1>
+    <p>20241573 이세영 | p5.js 작품</p>
+</header>
+
+<div class="gallery">
+
+    <!-- 과제1 -->
+    <a href="assignment1/index.html" class="card">
+        <img src="images/abstract.png">
+
+        <div class="tag static">정적 작품</div>
+
+        <div class="info">
+            <h2>과제 1. 추상화 그리기</h2>
+            <p>도형과 색을 활용한 추상 예술 표현</p>
+        </div>
+    </a>
+
+    <!-- 과제4 -->
+    <a href="assignment4/index.html" class="card">
+        <img src="images/abstract_motion.gif">
+
+        <div class="tag dynamic">동적 작품</div>
+
+        <div class="info">
+            <h2>과제 4. 움직이는 추상화</h2>
+            <p>시간 변화에 따라 움직이는 추상 패턴</p>
+        </div>
+    </a>
+
+    <!-- 과제2 -->
+    <a href="assignment2/index.html" class="card">
+        <img src="images/character.png">
+
+        <div class="tag static">정적 작품</div>
+
+        <div class="info">
+            <h2>과제 2. 캐릭터 그리기</h2>
+            <p>직접 디자인한 캐릭터 일러스트</p>
+        </div>
+    </a>
+
+    <!-- 과제3 -->
+    <a href="assignment3/index.html" class="card">
+        <img src="images/character_motion.gif">
+
+        <div class="tag dynamic">동적 작품</div>
+
+        <div class="info">
+            <h2>과제 3. 움직이는 캐릭터</h2>
+            <p>애니메이션이 적용된 캐릭터 작품</p>
+        </div>
+    </a>
+
+</div>
+
+<footer>
+    Creative Coding with p5.js
+</footer>
+
+</body>
+</html>
